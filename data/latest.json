@@ -24,17 +24,17 @@
     ]
   },
   "economy": {
-    "circulating_supply_sol": 592430349.98,
-    "defi_tvl_usd": 4576275414.487328,
-    "dex_volume_24h_usd": 1031504044.38,
-    "dex_volume_30d_usd": 46201720187.79996,
-    "dex_volume_7d_usd": 8997528446.320002,
-    "dex_volume_change_24h_pct": 18.48,
-    "sol_market_cap_usd": 41726662059.3886,
-    "sol_price_change_24h_pct": -2.089177187442744,
-    "sol_price_usd": 70.44,
-    "stablecoin_supply_usd": 12866594861.291374,
-    "total_supply_sol": 638346277.11
+    "circulating_supply_sol": 592485565.85,
+    "defi_tvl_usd": 4578155596.675533,
+    "dex_volume_24h_usd": 1011052010.7800001,
+    "dex_volume_30d_usd": 44391590855.20996,
+    "dex_volume_7d_usd": 8136840229.2300005,
+    "dex_volume_change_24h_pct": -1.99,
+    "sol_market_cap_usd": 42087901745.22727,
+    "sol_price_change_24h_pct": -0.1899793835659321,
+    "sol_price_usd": 71.02,
+    "stablecoin_supply_usd": 12816285061.903809,
+    "total_supply_sol": 638407318.0
   },
   "ecosystem": {
     "agave_releases": [
@@ -108,21 +108,8 @@
       }
     ]
   },
-  "generated_at": "2026-11-28T20:12:58Z",
+  "generated_at": "2026-11-29T07:36:42Z",
   "history": [
-    {
-      "generated_at": "2026-11-07T06:06:26Z",
-      "metrics": {
-        "defi_tvl_usd": 5246115614.941513,
-        "delinquent_stake_pct": 0.3027,
-        "dex_volume_24h_usd": 1855725891.85,
-        "non_vote_tps": 1004.77,
-        "slot_time_ms": 209.06,
-        "sol_price_usd": 90.19,
-        "stablecoin_supply_usd": 14446567257.907923,
-        "tps": 1004.77
-      }
-    },
     {
       "generated_at": "2026-11-07T13:11:21Z",
       "metrics": {
@@ -733,88 +720,101 @@
         "stablecoin_supply_usd": 12866594861.291374,
         "tps": 1874.98
       }
+    },
+    {
+      "generated_at": "2026-11-29T07:36:42Z",
+      "metrics": {
+        "defi_tvl_usd": 4578155596.675533,
+        "delinquent_stake_pct": 0.0317,
+        "dex_volume_24h_usd": 1011052010.7800001,
+        "non_vote_tps": 997.5,
+        "slot_time_ms": 214.29,
+        "sol_price_usd": 71.02,
+        "stablecoin_supply_usd": 12816285061.903809,
+        "tps": 997.5
+      }
     }
   ],
   "network": {
-    "block_height": 453096099,
-    "epoch": 1099,
-    "epoch_progress_pct": 73.07,
-    "epoch_slot_index": 315682,
+    "block_height": 453288428,
+    "epoch": 1100,
+    "epoch_progress_pct": 17.61,
+    "epoch_slot_index": 76077,
     "epoch_slots": 432000,
     "health": "ok",
-    "non_vote_tps_recent": 1874.98,
-    "non_vote_tps_rolling": 1829.28,
+    "non_vote_tps_recent": 997.5,
+    "non_vote_tps_rolling": 1092.42,
     "sample_count": 60,
     "sample_window_seconds": 3600,
-    "slot": 475083682,
-    "slot_time_ms_recent": 215.83,
+    "slot": 475276077,
+    "slot_time_ms_recent": 214.29,
     "solana_core_version": "4.4.2",
-    "tps_recent": 1874.98,
-    "tps_rolling": 1829.28,
-    "transaction_count": 568791234846
+    "tps_recent": 997.5,
+    "tps_rolling": 1092.42,
+    "transaction_count": 568849992179
   },
   "schema_version": "solana.ecosystem.pulse.v1",
   "sources": [
     {
-      "checked_at": "2026-11-28T20:12:52Z",
+      "checked_at": "2026-11-29T07:36:36Z",
       "error": null,
-      "latency_ms": 424,
+      "latency_ms": 330,
       "name": "agave_releases",
       "status": "ok",
       "url": "https://api.github.com/repos/anza-xyz/agave/releases?per_page=5"
     },
     {
-      "checked_at": "2026-11-28T20:12:52Z",
+      "checked_at": "2026-11-29T07:36:36Z",
       "error": null,
-      "latency_ms": 159,
+      "latency_ms": 107,
       "name": "coingecko",
       "status": "ok",
       "url": "https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=usd&include_24hr_change=true&include_market_cap=true"
     },
     {
-      "checked_at": "2026-11-28T20:12:52Z",
+      "checked_at": "2026-11-29T07:36:36Z",
       "error": null,
-      "latency_ms": 279,
+      "latency_ms": 687,
       "name": "defillama_chains",
       "status": "ok",
       "url": "https://api.llama.fi/v2/chains"
     },
     {
-      "checked_at": "2026-11-28T20:12:52Z",
+      "checked_at": "2026-11-29T07:36:36Z",
       "error": null,
-      "latency_ms": 314,
+      "latency_ms": 3668,
       "name": "defillama_dex",
       "status": "ok",
       "url": "https://api.llama.fi/overview/dexs/Solana?excludeTotalDataChart=true&excludeTotalDataChartBreakdown=true&dataType=dailyVolume"
     },
     {
-      "checked_at": "2026-11-28T20:12:52Z",
+      "checked_at": "2026-11-29T07:36:36Z",
       "error": null,
-      "latency_ms": 400,
+      "latency_ms": 778,
       "name": "defillama_stables",
       "status": "ok",
       "url": "https://stablecoins.llama.fi/stablecoinchains"
     },
     {
-      "checked_at": "2026-11-28T20:12:52Z",
+      "checked_at": "2026-11-29T07:36:36Z",
       "error": null,
-      "latency_ms": 307,
+      "latency_ms": 235,
       "name": "simd_updates",
       "status": "ok",
       "url": "https://api.github.com/repos/solana-foundation/solana-improvement-documents/commits?per_page=5"
     },
     {
-      "checked_at": "2026-11-28T20:12:52Z",
+      "checked_at": "2026-11-29T07:36:36Z",
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "latency_ms": 172,
+      "latency_ms": 138,
       "name": "solana_news",
       "status": "error",
       "url": "https://solana.com/rss.xml"
     },
     {
-      "checked_at": "2026-11-28T20:12:52Z",
+      "checked_at": "2026-11-29T07:36:36Z",
       "error": null,
-      "latency_ms": 5479,
+      "latency_ms": 6223,
       "name": "solana_rpc",
       "status": "ok",
       "url": "https://api.mainnet-beta.solana.com"
@@ -822,72 +822,72 @@
   ],
   "status": "watch",
   "validators": {
-    "active_count": 654,
-    "active_stake_sol": 423225470.05,
-    "delinquent_count": 11,
-    "delinquent_stake_pct": 0.0775,
-    "delinquent_stake_sol": 328074.32,
+    "active_count": 652,
+    "active_stake_sol": 423985377.88,
+    "delinquent_count": 18,
+    "delinquent_stake_pct": 0.0317,
+    "delinquent_stake_sol": 134305.63,
     "nakamoto_33_coefficient": 18,
-    "top_10_stake_pct": 24.96,
+    "top_10_stake_pct": 24.93,
     "top_validators": [
       {
         "commission_pct": 0,
         "node_identity": "HEL1USMZKAL2odpNBj2oCjffnFGaYwmbGmyewGv1e2TU",
-        "stake_sol": 16820638.61,
+        "stake_sol": 16823496.21,
         "vote_account": "he1iusunGwqrNtafDtLdhsUQDFvo13z9sUa36PauBtk"
       },
       {
         "commission_pct": 7,
         "node_identity": "Fd7btgySsrjuo25CJCj7oE7VPMyezDhnx7pZkj2v69Nk",
-        "stake_sol": 15937963.55,
+        "stake_sol": 15950855.63,
         "vote_account": "CcaHc2L43ZWjwCHART3oZoJvHLAe9hzT2DJNUpBzoTN1"
       },
       {
         "commission_pct": 0,
         "node_identity": "DRpbCBMxVnDK7maPM5tGv6MvB3v1sRMC86PZ8okm21hy",
-        "stake_sol": 12430258.65,
+        "stake_sol": 12438404.18,
         "vote_account": "3N7s9zXMZ4QqvHQR15t5GNHyqc89KduzMP7423eWiD5g"
       },
       {
         "commission_pct": 0,
         "node_identity": "E1r4Psq84tHfQ6aPTvvDka4U3u8zPVD7gEUrH25RdxHL",
-        "stake_sol": 10239620.78,
+        "stake_sol": 10241092.46,
         "vote_account": "8GbwASqdpw4dVcwbWUxbHXMrjyQx2aKkoBR5H1GJF8iD"
       },
       {
         "commission_pct": 10,
         "node_identity": "7jtWrBuj9k2E5RnoHGWSBosBwqwjZMvEnhe9qGLJdhT4",
-        "stake_sol": 9920125.48,
+        "stake_sol": 9932549.51,
         "vote_account": "51JBzSTU5rAM8gLAVQKgp4WoZerQcSqWC7BitBzgUNAm"
       },
       {
         "commission_pct": 5,
         "node_identity": "JUPiTERkf97eKN222JwY7bkpWuJnwqKtT44fsbJfhkr",
-        "stake_sol": 9625966.46,
+        "stake_sol": 9634648.54,
         "vote_account": "CatzoSMUkTRidT5DwBxAC2pEtnwMBTpkCepHkFgZDiqb"
       },
       {
         "commission_pct": 7,
         "node_identity": "C8Bey3LKVJHVqN6xPTeW8WJfUgFQAeGNBpT4Rp99JP1k",
-        "stake_sol": 9299547.51,
+        "stake_sol": 9309263.03,
         "vote_account": "26pV97Ce83ZQ6Kz9XT4td8tdoUFPTng8Fb8gPyc53dJx"
       },
       {
         "commission_pct": 7,
         "node_identity": "EvnRmnMrd69kFdbLMxWkTn1icZ7DCceRhvmb2SJXqDo4",
-        "stake_sol": 8045358.35,
+        "stake_sol": 8050097.72,
         "vote_account": "9QU2QSxhb24FUX3Tu2FpczXjpK3VYrvRudywSZaM29mF"
       },
       {
         "commission_pct": 0,
         "node_identity": "Awes4Tr6TX8JDzEhCZY2QVNimT6iD1zWHzf1vNyGvpLM",
-        "stake_sol": 6973110.12,
+        "stake_sol": 6973944.57,
         "vote_account": "DumiCKHVqoCQKD8roLApzR5Fit8qGV5fVQsJV9sTZk4a"
       },
       {
         "commission_pct": 5,
         "node_identity": "9eGrDohdNTAo61DRHyfMuqKWXqYnA3i254Wiszxe8FoY",
-        "stake_sol": 6346579.32,
+        "stake_sol": 6347250.77,
         "vote_account": "CvSb7wdQAFpHuSpTYTJnX5SYH4hCfQ9VuGnqrKaKwycB"
       }
     ]
