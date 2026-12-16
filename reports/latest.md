@@ -1,25 +1,26 @@
 # Solana Ecosystem Pulse
 
-_Generated 2026-12-16T08:39:38Z · schema `solana.ecosystem.pulse.v1` · status **watch**_
+_Generated 2026-12-16T21:10:03Z · schema `solana.ecosystem.pulse.v1` · status **watch**_
 
 ## Executive snapshot
 
 | Metric | Value |
 |---|---:|
 | Network health | ok |
-| Recent TPS / non-vote TPS | 1,474.0 / 1,474.0 |
-| Recent slot time | 222.2 ms |
-| Epoch progress | 6.9% |
-| Active / delinquent validators | 635 / 47 |
-| Delinquent stake | 0.073% |
+| Recent TPS / non-vote TPS | 2,390.7 / 2,390.7 |
+| Recent slot time | 214.3 ms |
+| Epoch progress | 54.8% |
+| Active / delinquent validators | 637 / 45 |
+| Delinquent stake | 0.035% |
 | Nakamoto coefficient (33%) | 18 |
-| SOL price (24h) | $55.72 (1.18%) |
-| DeFi TVL | $3.91B |
-| Stablecoin supply | $12.77B |
-| DEX volume, 24h | $996.63M |
+| SOL price (24h) | $53.83 (-3.59%) |
+| DeFi TVL | $3.81B |
+| Stablecoin supply | $12.63B |
+| DEX volume, 24h | $1.07B |
 
 ## Anomalies
 
+- **WARNING: defi_tvl_usd:** defi_tvl_usd is unusually below its recent baseline. (robust z=-3.79, median=4.572e+09, n=48)
 - **WARNING: source.solana_news:** solana_news failed; output is partial. (HTTPError: HTTP Error 429: Too Many Requests)
 
 ## Validator concentration
@@ -44,24 +45,24 @@ _Generated 2026-12-16T08:39:38Z · schema `solana.ecosystem.pulse.v1` · status 
 
 ### Agave releases
 
+- [Release v4.5.1](https://github.com/anza-xyz/agave/releases/tag/v4.5.1) (2026-12-16T16:07:38Z)
 - [Release v4.5.0](https://github.com/anza-xyz/agave/releases/tag/v4.5.0) (2026-12-08T21:55:58Z)
 - [Release v5.0.0-alpha.2](https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.2) (2026-12-08T14:53:34Z)
 - [Release v4.5.0-rc.1](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.1) (2026-11-27T18:56:05Z)
 - [Release v4.4.2](https://github.com/anza-xyz/agave/releases/tag/v4.4.2) (2026-11-27T19:04:56Z)
-- [Release v4.5.0-rc.0](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.0) (2026-11-25T19:04:00Z)
 
 ## Source health
 
 | Source | Status | Latency | Checked |
 |---|---|---:|---|
-| [agave_releases](https://api.github.com/repos/anza-xyz/agave/releases?per_page=5) | ok | 195 ms | 2026-12-16T08:39:32Z |
-| [coingecko](https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=usd&include_24hr_change=true&include_market_cap=true) | ok | 68 ms | 2026-12-16T08:39:32Z |
-| [defillama_chains](https://api.llama.fi/v2/chains) | ok | 87 ms | 2026-12-16T08:39:32Z |
-| [defillama_dex](https://api.llama.fi/overview/dexs/Solana?excludeTotalDataChart=true&excludeTotalDataChartBreakdown=true&dataType=dailyVolume) | ok | 799 ms | 2026-12-16T08:39:32Z |
-| [defillama_stables](https://stablecoins.llama.fi/stablecoinchains) | ok | 77 ms | 2026-12-16T08:39:32Z |
-| [simd_updates](https://api.github.com/repos/solana-foundation/solana-improvement-documents/commits?per_page=5) | ok | 183 ms | 2026-12-16T08:39:32Z |
-| [solana_news](https://solana.com/rss.xml) | error | 46 ms | 2026-12-16T08:39:32Z |
-| [solana_rpc](https://api.mainnet-beta.solana.com) | ok | 6173 ms | 2026-12-16T08:39:32Z |
+| [agave_releases](https://api.github.com/repos/anza-xyz/agave/releases?per_page=5) | ok | 315 ms | 2026-12-16T21:09:56Z |
+| [coingecko](https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=usd&include_24hr_change=true&include_market_cap=true) | ok | 157 ms | 2026-12-16T21:09:56Z |
+| [defillama_chains](https://api.llama.fi/v2/chains) | ok | 93 ms | 2026-12-16T21:09:56Z |
+| [defillama_dex](https://api.llama.fi/overview/dexs/Solana?excludeTotalDataChart=true&excludeTotalDataChartBreakdown=true&dataType=dailyVolume) | ok | 1186 ms | 2026-12-16T21:09:56Z |
+| [defillama_stables](https://stablecoins.llama.fi/stablecoinchains) | ok | 96 ms | 2026-12-16T21:09:56Z |
+| [simd_updates](https://api.github.com/repos/solana-foundation/solana-improvement-documents/commits?per_page=5) | ok | 280 ms | 2026-12-16T21:09:56Z |
+| [solana_news](https://solana.com/rss.xml) | error | 64 ms | 2026-12-16T21:09:56Z |
+| [solana_rpc](https://api.mainnet-beta.solana.com) | ok | 6802 ms | 2026-12-16T21:09:56Z |
 
 ## Coverage and interpretation
 
