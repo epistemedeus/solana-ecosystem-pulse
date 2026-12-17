@@ -1,20 +1,6 @@
 {
   "anomalies": [
     {
-      "basis": "HTTPError: HTTP Error 403: rate limit exceeded",
-      "message": "agave_releases failed; output is partial.",
-      "metric": "source.agave_releases",
-      "severity": "warning",
-      "value": null
-    },
-    {
-      "basis": "HTTPError: HTTP Error 403: rate limit exceeded",
-      "message": "simd_updates failed; output is partial.",
-      "metric": "source.simd_updates",
-      "severity": "warning",
-      "value": null
-    },
-    {
       "basis": "HTTPError: HTTP Error 429: Too Many Requests",
       "message": "solana_news failed; output is partial.",
       "metric": "source.solana_news",
@@ -38,38 +24,92 @@
     ]
   },
   "economy": {
-    "circulating_supply_sol": 595652610.1,
-    "defi_tvl_usd": 3979034749.483955,
+    "circulating_supply_sol": 595652356.22,
+    "defi_tvl_usd": 4026156616.155882,
     "dex_volume_24h_usd": 1135754118.76,
     "dex_volume_30d_usd": 40514689789.60996,
     "dex_volume_7d_usd": 6737481642.35,
     "dex_volume_change_24h_pct": 6.26,
-    "sol_market_cap_usd": 34000027723.746834,
-    "sol_price_change_24h_pct": 3.6206868459087715,
-    "sol_price_usd": 57.08,
-    "stablecoin_supply_usd": 12610871889.118961,
-    "total_supply_sol": 639435534.48
+    "sol_market_cap_usd": 34375639908.4499,
+    "sol_price_change_24h_pct": 6.515562915891255,
+    "sol_price_usd": 57.71,
+    "stablecoin_supply_usd": 12685524365.318266,
+    "total_supply_sol": 639435282.8
   },
   "ecosystem": {
-    "agave_releases": [],
-    "news": [],
-    "simd_updates": []
-  },
-  "generated_at": "2026-12-17T13:18:51Z",
-  "history": [
-    {
-      "generated_at": "2026-11-19T20:43:56Z",
-      "metrics": {
-        "defi_tvl_usd": 4762614715.335162,
-        "delinquent_stake_pct": 0.0254,
-        "dex_volume_24h_usd": 1815395819.3100002,
-        "non_vote_tps": 2422.38,
-        "slot_time_ms": 215.83,
-        "sol_price_usd": 72.9,
-        "stablecoin_supply_usd": 12868863662.38992,
-        "tps": 2422.42
+    "agave_releases": [
+      {
+        "name": "Release v4.5.1",
+        "prerelease": true,
+        "published_at": "2026-12-16T16:07:38Z",
+        "tag": "v4.5.1",
+        "url": "https://github.com/anza-xyz/agave/releases/tag/v4.5.1"
+      },
+      {
+        "name": "Release v4.5.0",
+        "prerelease": false,
+        "published_at": "2026-12-08T21:55:58Z",
+        "tag": "v4.5.0",
+        "url": "https://github.com/anza-xyz/agave/releases/tag/v4.5.0"
+      },
+      {
+        "name": "Release v5.0.0-alpha.2",
+        "prerelease": true,
+        "published_at": "2026-12-08T14:53:34Z",
+        "tag": "v5.0.0-alpha.2",
+        "url": "https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.2"
+      },
+      {
+        "name": "Release v4.5.0-rc.1",
+        "prerelease": false,
+        "published_at": "2026-11-27T18:56:05Z",
+        "tag": "v4.5.0-rc.1",
+        "url": "https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.1"
+      },
+      {
+        "name": "Release v4.4.2",
+        "prerelease": false,
+        "published_at": "2026-11-27T19:04:56Z",
+        "tag": "v4.4.2",
+        "url": "https://github.com/anza-xyz/agave/releases/tag/v4.4.2"
       }
-    },
+    ],
+    "news": [],
+    "simd_updates": [
+      {
+        "message": "SIMD-0759: Typed Transaction Signers (#759)",
+        "sha": "74c50984158b",
+        "updated_at": "2026-12-17T16:24:34Z",
+        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/74c50984158b8fd7271cd4af95e274aa9b0e96e7"
+      },
+      {
+        "message": "Amend SIMD-0701: remove epoch-keyed fields (#766)",
+        "sha": "57104715aeb8",
+        "updated_at": "2026-12-11T19:41:21Z",
+        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/57104715aeb8cccb499fe70890acb5722bf25614"
+      },
+      {
+        "message": "VoteStateV5: clarifications on when deserialization must fail (#746)",
+        "sha": "eff6ac985142",
+        "updated_at": "2026-12-11T16:53:55Z",
+        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/eff6ac985142f973b12d1e378d9e04ac52553abb"
+      },
+      {
+        "message": "SIMD-0676: On-Chain Epoch Stakes (#676)",
+        "sha": "1974773ff227",
+        "updated_at": "2026-12-04T01:22:23Z",
+        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/1974773ff2279699b534e41934248c40a1413bfa"
+      },
+      {
+        "message": "rewards: Use live block commission collector (#700)",
+        "sha": "84d9b495da43",
+        "updated_at": "2026-12-01T21:26:23Z",
+        "url": "https://github.com/solana-foundation/solana-improvement-documents/commit/84d9b495da43121f6b140e7663e90006f0f15abb"
+      }
+    ]
+  },
+  "generated_at": "2026-12-17T22:10:58Z",
+  "history": [
     {
       "generated_at": "2026-11-20T07:25:13Z",
       "metrics": {
@@ -680,88 +720,101 @@
         "stablecoin_supply_usd": 12610871889.118961,
         "tps": 1436.25
       }
+    },
+    {
+      "generated_at": "2026-12-17T22:10:58Z",
+      "metrics": {
+        "defi_tvl_usd": 4026156616.155882,
+        "delinquent_stake_pct": 0.0122,
+        "dex_volume_24h_usd": 1135754118.76,
+        "non_vote_tps": 2216.35,
+        "slot_time_ms": 217.39,
+        "sol_price_usd": 57.71,
+        "stablecoin_supply_usd": 12685524365.318266,
+        "tps": 2216.35
+      }
     }
   ],
   "network": {
-    "block_height": 460621690,
+    "block_height": 460769498,
     "epoch": 1117,
-    "epoch_progress_pct": 17.51,
-    "epoch_slot_index": 75656,
+    "epoch_progress_pct": 51.77,
+    "epoch_slot_index": 223665,
     "epoch_slots": 432000,
     "health": "ok",
-    "non_vote_tps_recent": 1436.25,
-    "non_vote_tps_rolling": 1581.89,
+    "non_vote_tps_recent": 2216.35,
+    "non_vote_tps_rolling": 2230.13,
     "sample_count": 60,
     "sample_window_seconds": 3600,
-    "slot": 482619656,
-    "slot_time_ms_recent": 215.83,
+    "slot": 482767665,
+    "slot_time_ms_recent": 217.39,
     "solana_core_version": "4.5.1",
-    "tps_recent": 1436.25,
-    "tps_rolling": 1581.9,
-    "transaction_count": 571608209585
+    "tps_recent": 2216.35,
+    "tps_rolling": 2230.13,
+    "transaction_count": 571681951099
   },
   "schema_version": "solana.ecosystem.pulse.v1",
   "sources": [
     {
-      "checked_at": "2026-12-17T13:18:44Z",
-      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
-      "latency_ms": 39,
+      "checked_at": "2026-12-17T22:10:51Z",
+      "error": null,
+      "latency_ms": 502,
       "name": "agave_releases",
-      "status": "error",
+      "status": "ok",
       "url": "https://api.github.com/repos/anza-xyz/agave/releases?per_page=5"
     },
     {
-      "checked_at": "2026-12-17T13:18:44Z",
+      "checked_at": "2026-12-17T22:10:51Z",
       "error": null,
-      "latency_ms": 73,
+      "latency_ms": 184,
       "name": "coingecko",
       "status": "ok",
       "url": "https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=usd&include_24hr_change=true&include_market_cap=true"
     },
     {
-      "checked_at": "2026-12-17T13:18:44Z",
+      "checked_at": "2026-12-17T22:10:51Z",
       "error": null,
-      "latency_ms": 398,
+      "latency_ms": 123,
       "name": "defillama_chains",
       "status": "ok",
       "url": "https://api.llama.fi/v2/chains"
     },
     {
-      "checked_at": "2026-12-17T13:18:44Z",
+      "checked_at": "2026-12-17T22:10:51Z",
       "error": null,
-      "latency_ms": 429,
+      "latency_ms": 185,
       "name": "defillama_dex",
       "status": "ok",
       "url": "https://api.llama.fi/overview/dexs/Solana?excludeTotalDataChart=true&excludeTotalDataChartBreakdown=true&dataType=dailyVolume"
     },
     {
-      "checked_at": "2026-12-17T13:18:44Z",
+      "checked_at": "2026-12-17T22:10:51Z",
       "error": null,
-      "latency_ms": 78,
+      "latency_ms": 918,
       "name": "defillama_stables",
       "status": "ok",
       "url": "https://stablecoins.llama.fi/stablecoinchains"
     },
     {
-      "checked_at": "2026-12-17T13:18:44Z",
-      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
-      "latency_ms": 38,
+      "checked_at": "2026-12-17T22:10:51Z",
+      "error": null,
+      "latency_ms": 396,
       "name": "simd_updates",
-      "status": "error",
+      "status": "ok",
       "url": "https://api.github.com/repos/solana-foundation/solana-improvement-documents/commits?per_page=5"
     },
     {
-      "checked_at": "2026-12-17T13:18:44Z",
+      "checked_at": "2026-12-17T22:10:51Z",
       "error": "HTTPError: HTTP Error 429: Too Many Requests",
-      "latency_ms": 88,
+      "latency_ms": 106,
       "name": "solana_news",
       "status": "error",
       "url": "https://solana.com/rss.xml"
     },
     {
-      "checked_at": "2026-12-17T13:18:44Z",
+      "checked_at": "2026-12-17T22:10:51Z",
       "error": null,
-      "latency_ms": 6931,
+      "latency_ms": 6464,
       "name": "solana_rpc",
       "status": "ok",
       "url": "https://api.mainnet-beta.solana.com"
@@ -769,11 +822,11 @@
   ],
   "status": "watch",
   "validators": {
-    "active_count": 638,
-    "active_stake_sol": 413083377.29,
-    "delinquent_count": 45,
+    "active_count": 639,
+    "active_stake_sol": 413083380.29,
+    "delinquent_count": 44,
     "delinquent_stake_pct": 0.0122,
-    "delinquent_stake_sol": 50209.0,
+    "delinquent_stake_sol": 50206.0,
     "nakamoto_33_coefficient": 18,
     "top_10_stake_pct": 25.14,
     "top_validators": [
