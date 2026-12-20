@@ -1,22 +1,22 @@
 # Solana Ecosystem Pulse
 
-_Generated 2026-12-20T05:12:19Z · schema `solana.ecosystem.pulse.v1` · status **watch**_
+_Generated 2026-12-20T12:29:14Z · schema `solana.ecosystem.pulse.v1` · status **watch**_
 
 ## Executive snapshot
 
 | Metric | Value |
 |---|---:|
 | Network health | ok |
-| Recent TPS / non-vote TPS | 1,195.9 / 1,195.9 |
-| Recent slot time | 216.6 ms |
-| Epoch progress | 63.1% |
+| Recent TPS / non-vote TPS | 1,285.7 / 1,285.7 |
+| Recent slot time | 214.3 ms |
+| Epoch progress | 91.1% |
 | Active / delinquent validators | 637 / 48 |
 | Delinquent stake | 0.099% |
 | Nakamoto coefficient (33%) | 18 |
-| SOL price (24h) | $59.36 (-0.42%) |
+| SOL price (24h) | $60.01 (-0.48%) |
 | DeFi TVL | $4.07B |
-| Stablecoin supply | $12.45B |
-| DEX volume, 24h | $915.50M |
+| Stablecoin supply | $12.33B |
+| DEX volume, 24h | $855.18M |
 
 ## Anomalies
 
@@ -54,14 +54,14 @@ _Generated 2026-12-20T05:12:19Z · schema `solana.ecosystem.pulse.v1` · status 
 
 | Source | Status | Latency | Checked |
 |---|---|---:|---|
-| [agave_releases](https://api.github.com/repos/anza-xyz/agave/releases?per_page=5) | ok | 184 ms | 2026-12-20T05:12:12Z |
-| [coingecko](https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=usd&include_24hr_change=true&include_market_cap=true) | ok | 99 ms | 2026-12-20T05:12:12Z |
-| [defillama_chains](https://api.llama.fi/v2/chains) | ok | 80 ms | 2026-12-20T05:12:12Z |
-| [defillama_dex](https://api.llama.fi/overview/dexs/Solana?excludeTotalDataChart=true&excludeTotalDataChartBreakdown=true&dataType=dailyVolume) | ok | 96 ms | 2026-12-20T05:12:12Z |
-| [defillama_stables](https://stablecoins.llama.fi/stablecoinchains) | ok | 61 ms | 2026-12-20T05:12:12Z |
-| [simd_updates](https://api.github.com/repos/solana-foundation/solana-improvement-documents/commits?per_page=5) | ok | 165 ms | 2026-12-20T05:12:12Z |
-| [solana_news](https://solana.com/rss.xml) | error | 56 ms | 2026-12-20T05:12:12Z |
-| [solana_rpc](https://api.mainnet-beta.solana.com) | ok | 7337 ms | 2026-12-20T05:12:12Z |
+| [agave_releases](https://api.github.com/repos/anza-xyz/agave/releases?per_page=5) | ok | 286 ms | 2026-12-20T12:29:07Z |
+| [coingecko](https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=usd&include_24hr_change=true&include_market_cap=true) | ok | 107 ms | 2026-12-20T12:29:07Z |
+| [defillama_chains](https://api.llama.fi/v2/chains) | ok | 113 ms | 2026-12-20T12:29:07Z |
+| [defillama_dex](https://api.llama.fi/overview/dexs/Solana?excludeTotalDataChart=true&excludeTotalDataChartBreakdown=true&dataType=dailyVolume) | ok | 984 ms | 2026-12-20T12:29:07Z |
+| [defillama_stables](https://stablecoins.llama.fi/stablecoinchains) | ok | 649 ms | 2026-12-20T12:29:07Z |
+| [simd_updates](https://api.github.com/repos/solana-foundation/solana-improvement-documents/commits?per_page=5) | ok | 273 ms | 2026-12-20T12:29:07Z |
+| [solana_news](https://solana.com/rss.xml) | error | 110 ms | 2026-12-20T12:29:07Z |
+| [solana_rpc](https://api.mainnet-beta.solana.com) | ok | 7460 ms | 2026-12-20T12:29:07Z |
 
 ## Coverage and interpretation
 
