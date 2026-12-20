@@ -1,27 +1,25 @@
 # Solana Ecosystem Pulse
 
-_Generated 2026-12-19T21:26:06Z · schema `solana.ecosystem.pulse.v1` · status **watch**_
+_Generated 2026-12-20T05:12:19Z · schema `solana.ecosystem.pulse.v1` · status **watch**_
 
 ## Executive snapshot
 
 | Metric | Value |
 |---|---:|
 | Network health | ok |
-| Recent TPS / non-vote TPS | 1,886.3 / 1,886.3 |
-| Recent slot time | 214.3 ms |
-| Epoch progress | 33.1% |
+| Recent TPS / non-vote TPS | 1,195.9 / 1,195.9 |
+| Recent slot time | 216.6 ms |
+| Epoch progress | 63.1% |
 | Active / delinquent validators | 637 / 48 |
 | Delinquent stake | 0.099% |
 | Nakamoto coefficient (33%) | 18 |
-| SOL price (24h) | $60.21 (5.23%) |
-| DeFi TVL | $4.09B |
-| Stablecoin supply | $12.52B |
-| DEX volume, 24h | $1.01B |
+| SOL price (24h) | $59.36 (-0.42%) |
+| DeFi TVL | $4.07B |
+| Stablecoin supply | $12.45B |
+| DEX volume, 24h | $915.50M |
 
 ## Anomalies
 
-- **WARNING: source.agave_releases:** agave_releases failed; output is partial. (HTTPError: HTTP Error 403: rate limit exceeded)
-- **WARNING: source.simd_updates:** simd_updates failed; output is partial. (HTTPError: HTTP Error 403: rate limit exceeded)
 - **WARNING: source.solana_news:** solana_news failed; output is partial. (HTTPError: HTTP Error 429: Too Many Requests)
 
 ## Validator concentration
@@ -46,19 +44,24 @@ _Generated 2026-12-19T21:26:06Z · schema `solana.ecosystem.pulse.v1` · status 
 
 ### Agave releases
 
+- [Release v4.5.1](https://github.com/anza-xyz/agave/releases/tag/v4.5.1) (2026-12-16T16:07:38Z)
+- [Release v4.5.0](https://github.com/anza-xyz/agave/releases/tag/v4.5.0) (2026-12-08T21:55:58Z)
+- [Release v5.0.0-alpha.2](https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.2) (2026-12-08T14:53:34Z)
+- [Release v4.5.0-rc.1](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.1) (2026-11-27T18:56:05Z)
+- [Release v4.4.2](https://github.com/anza-xyz/agave/releases/tag/v4.4.2) (2026-11-27T19:04:56Z)
 
 ## Source health
 
 | Source | Status | Latency | Checked |
 |---|---|---:|---|
-| [agave_releases](https://api.github.com/repos/anza-xyz/agave/releases?per_page=5) | error | 128 ms | 2026-12-19T21:26:00Z |
-| [coingecko](https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=usd&include_24hr_change=true&include_market_cap=true) | ok | 200 ms | 2026-12-19T21:26:00Z |
-| [defillama_chains](https://api.llama.fi/v2/chains) | ok | 131 ms | 2026-12-19T21:26:00Z |
-| [defillama_dex](https://api.llama.fi/overview/dexs/Solana?excludeTotalDataChart=true&excludeTotalDataChartBreakdown=true&dataType=dailyVolume) | ok | 2756 ms | 2026-12-19T21:26:00Z |
-| [defillama_stables](https://stablecoins.llama.fi/stablecoinchains) | ok | 129 ms | 2026-12-19T21:26:00Z |
-| [simd_updates](https://api.github.com/repos/solana-foundation/solana-improvement-documents/commits?per_page=5) | error | 130 ms | 2026-12-19T21:26:00Z |
-| [solana_news](https://solana.com/rss.xml) | error | 133 ms | 2026-12-19T21:26:00Z |
-| [solana_rpc](https://api.mainnet-beta.solana.com) | ok | 6472 ms | 2026-12-19T21:26:00Z |
+| [agave_releases](https://api.github.com/repos/anza-xyz/agave/releases?per_page=5) | ok | 184 ms | 2026-12-20T05:12:12Z |
+| [coingecko](https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=usd&include_24hr_change=true&include_market_cap=true) | ok | 99 ms | 2026-12-20T05:12:12Z |
+| [defillama_chains](https://api.llama.fi/v2/chains) | ok | 80 ms | 2026-12-20T05:12:12Z |
+| [defillama_dex](https://api.llama.fi/overview/dexs/Solana?excludeTotalDataChart=true&excludeTotalDataChartBreakdown=true&dataType=dailyVolume) | ok | 96 ms | 2026-12-20T05:12:12Z |
+| [defillama_stables](https://stablecoins.llama.fi/stablecoinchains) | ok | 61 ms | 2026-12-20T05:12:12Z |
+| [simd_updates](https://api.github.com/repos/solana-foundation/solana-improvement-documents/commits?per_page=5) | ok | 165 ms | 2026-12-20T05:12:12Z |
+| [solana_news](https://solana.com/rss.xml) | error | 56 ms | 2026-12-20T05:12:12Z |
+| [solana_rpc](https://api.mainnet-beta.solana.com) | ok | 7337 ms | 2026-12-20T05:12:12Z |
 
 ## Coverage and interpretation
 
