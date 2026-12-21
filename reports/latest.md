@@ -1,27 +1,25 @@
 # Solana Ecosystem Pulse
 
-_Generated 2026-12-20T21:42:08Z · schema `solana.ecosystem.pulse.v1` · status **watch**_
+_Generated 2026-12-21T05:49:14Z · schema `solana.ecosystem.pulse.v1` · status **watch**_
 
 ## Executive snapshot
 
 | Metric | Value |
 |---|---:|
 | Network health | ok |
-| Recent TPS / non-vote TPS | 1,674.9 / 1,674.9 |
+| Recent TPS / non-vote TPS | 1,130.8 / 1,130.8 |
 | Recent slot time | 217.4 ms |
-| Epoch progress | 26.6% |
+| Epoch progress | 57.9% |
 | Active / delinquent validators | 641 / 46 |
 | Delinquent stake | 0.056% |
 | Nakamoto coefficient (33%) | 18 |
-| SOL price (24h) | $59.53 (-1.15%) |
-| DeFi TVL | $4.09B |
-| Stablecoin supply | $12.37B |
-| DEX volume, 24h | $855.19M |
+| SOL price (24h) | $59.11 (-0.16%) |
+| DeFi TVL | $4.04B |
+| Stablecoin supply | $12.40B |
+| DEX volume, 24h | $884.52M |
 
 ## Anomalies
 
-- **WARNING: source.agave_releases:** agave_releases failed; output is partial. (HTTPError: HTTP Error 403: rate limit exceeded)
-- **WARNING: source.simd_updates:** simd_updates failed; output is partial. (HTTPError: HTTP Error 403: rate limit exceeded)
 - **WARNING: source.solana_news:** solana_news failed; output is partial. (HTTPError: HTTP Error 429: Too Many Requests)
 
 ## Validator concentration
@@ -46,19 +44,24 @@ _Generated 2026-12-20T21:42:08Z · schema `solana.ecosystem.pulse.v1` · status 
 
 ### Agave releases
 
+- [Release v4.5.1](https://github.com/anza-xyz/agave/releases/tag/v4.5.1) (2026-12-16T16:07:38Z)
+- [Release v4.5.0](https://github.com/anza-xyz/agave/releases/tag/v4.5.0) (2026-12-08T21:55:58Z)
+- [Release v5.0.0-alpha.2](https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.2) (2026-12-08T14:53:34Z)
+- [Release v4.5.0-rc.1](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.1) (2026-11-27T18:56:05Z)
+- [Release v4.4.2](https://github.com/anza-xyz/agave/releases/tag/v4.4.2) (2026-11-27T19:04:56Z)
 
 ## Source health
 
 | Source | Status | Latency | Checked |
 |---|---|---:|---|
-| [agave_releases](https://api.github.com/repos/anza-xyz/agave/releases?per_page=5) | error | 93 ms | 2026-12-20T21:42:01Z |
-| [coingecko](https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=usd&include_24hr_change=true&include_market_cap=true) | ok | 146 ms | 2026-12-20T21:42:01Z |
-| [defillama_chains](https://api.llama.fi/v2/chains) | ok | 98 ms | 2026-12-20T21:42:01Z |
-| [defillama_dex](https://api.llama.fi/overview/dexs/Solana?excludeTotalDataChart=true&excludeTotalDataChartBreakdown=true&dataType=dailyVolume) | ok | 1115 ms | 2026-12-20T21:42:01Z |
-| [defillama_stables](https://stablecoins.llama.fi/stablecoinchains) | ok | 87 ms | 2026-12-20T21:42:01Z |
-| [simd_updates](https://api.github.com/repos/solana-foundation/solana-improvement-documents/commits?per_page=5) | error | 93 ms | 2026-12-20T21:42:01Z |
-| [solana_news](https://solana.com/rss.xml) | error | 110 ms | 2026-12-20T21:42:01Z |
-| [solana_rpc](https://api.mainnet-beta.solana.com) | ok | 6913 ms | 2026-12-20T21:42:01Z |
+| [agave_releases](https://api.github.com/repos/anza-xyz/agave/releases?per_page=5) | ok | 658 ms | 2026-12-21T05:49:07Z |
+| [coingecko](https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=usd&include_24hr_change=true&include_market_cap=true) | ok | 158 ms | 2026-12-21T05:49:07Z |
+| [defillama_chains](https://api.llama.fi/v2/chains) | ok | 141 ms | 2026-12-21T05:49:07Z |
+| [defillama_dex](https://api.llama.fi/overview/dexs/Solana?excludeTotalDataChart=true&excludeTotalDataChartBreakdown=true&dataType=dailyVolume) | ok | 713 ms | 2026-12-21T05:49:07Z |
+| [defillama_stables](https://stablecoins.llama.fi/stablecoinchains) | ok | 143 ms | 2026-12-21T05:49:07Z |
+| [simd_updates](https://api.github.com/repos/solana-foundation/solana-improvement-documents/commits?per_page=5) | ok | 377 ms | 2026-12-21T05:49:07Z |
+| [solana_news](https://solana.com/rss.xml) | error | 116 ms | 2026-12-21T05:49:07Z |
+| [solana_rpc](https://api.mainnet-beta.solana.com) | ok | 6491 ms | 2026-12-21T05:49:07Z |
 
 ## Coverage and interpretation
 
