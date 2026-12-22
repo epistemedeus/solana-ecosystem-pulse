@@ -1,26 +1,25 @@
 # Solana Ecosystem Pulse
 
-_Generated 2026-12-22T00:43:42Z · schema `solana.ecosystem.pulse.v1` · status **watch**_
+_Generated 2026-12-22T14:13:37Z · schema `solana.ecosystem.pulse.v1` · status **watch**_
 
 ## Executive snapshot
 
 | Metric | Value |
 |---|---:|
 | Network health | ok |
-| Recent TPS / non-vote TPS | 2,150.0 / 2,150.0 |
-| Recent slot time | 217.4 ms |
-| Epoch progress | 30.7% |
-| Active / delinquent validators | 640 / 48 |
+| Recent TPS / non-vote TPS | 2,086.3 / 2,086.3 |
+| Recent slot time | 219.0 ms |
+| Epoch progress | 82.7% |
+| Active / delinquent validators | 641 / 47 |
 | Delinquent stake | 0.037% |
 | Nakamoto coefficient (33%) | 18 |
-| SOL price (24h) | $58.06 (-1.71%) |
-| DeFi TVL | $3.97B |
-| Stablecoin supply | $12.36B |
-| DEX volume, 24h | n/a |
+| SOL price (24h) | $57.36 (-0.31%) |
+| DeFi TVL | $3.96B |
+| Stablecoin supply | $12.41B |
+| DEX volume, 24h | $956.14M |
 
 ## Anomalies
 
-- **WARNING: source.defillama_dex:** defillama_dex failed; output is partial. (TimeoutError: The read operation timed out)
 - **WARNING: source.solana_news:** solana_news failed; output is partial. (HTTPError: HTTP Error 429: Too Many Requests)
 
 ## Validator concentration
@@ -45,24 +44,24 @@ _Generated 2026-12-22T00:43:42Z · schema `solana.ecosystem.pulse.v1` · status 
 
 ### Agave releases
 
+- [Release v4.5.2](https://github.com/anza-xyz/agave/releases/tag/v4.5.2) (2026-12-22T06:35:41Z)
 - [Release v4.5.1](https://github.com/anza-xyz/agave/releases/tag/v4.5.1) (2026-12-16T16:07:38Z)
 - [Release v4.5.0](https://github.com/anza-xyz/agave/releases/tag/v4.5.0) (2026-12-08T21:55:58Z)
 - [Release v5.0.0-alpha.2](https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.2) (2026-12-08T14:53:34Z)
 - [Release v4.5.0-rc.1](https://github.com/anza-xyz/agave/releases/tag/v4.5.0-rc.1) (2026-11-27T18:56:05Z)
-- [Release v4.4.2](https://github.com/anza-xyz/agave/releases/tag/v4.4.2) (2026-11-27T19:04:56Z)
 
 ## Source health
 
 | Source | Status | Latency | Checked |
 |---|---|---:|---|
-| [agave_releases](https://api.github.com/repos/anza-xyz/agave/releases?per_page=5) | ok | 198 ms | 2026-12-22T00:43:17Z |
-| [coingecko](https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=usd&include_24hr_change=true&include_market_cap=true) | ok | 65 ms | 2026-12-22T00:43:17Z |
-| [defillama_chains](https://api.llama.fi/v2/chains) | ok | 82 ms | 2026-12-22T00:43:17Z |
-| [defillama_dex](https://api.llama.fi/overview/dexs/Solana?excludeTotalDataChart=true&excludeTotalDataChartBreakdown=true&dataType=dailyVolume) | error | 25076 ms | 2026-12-22T00:43:17Z |
-| [defillama_stables](https://stablecoins.llama.fi/stablecoinchains) | ok | 67 ms | 2026-12-22T00:43:17Z |
-| [simd_updates](https://api.github.com/repos/solana-foundation/solana-improvement-documents/commits?per_page=5) | ok | 173 ms | 2026-12-22T00:43:17Z |
-| [solana_news](https://solana.com/rss.xml) | error | 52 ms | 2026-12-22T00:43:17Z |
-| [solana_rpc](https://api.mainnet-beta.solana.com) | ok | 6561 ms | 2026-12-22T00:43:17Z |
+| [agave_releases](https://api.github.com/repos/anza-xyz/agave/releases?per_page=5) | ok | 227 ms | 2026-12-22T14:13:31Z |
+| [coingecko](https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=usd&include_24hr_change=true&include_market_cap=true) | ok | 50 ms | 2026-12-22T14:13:31Z |
+| [defillama_chains](https://api.llama.fi/v2/chains) | ok | 54 ms | 2026-12-22T14:13:31Z |
+| [defillama_dex](https://api.llama.fi/overview/dexs/Solana?excludeTotalDataChart=true&excludeTotalDataChartBreakdown=true&dataType=dailyVolume) | ok | 797 ms | 2026-12-22T14:13:31Z |
+| [defillama_stables](https://stablecoins.llama.fi/stablecoinchains) | ok | 152 ms | 2026-12-22T14:13:31Z |
+| [simd_updates](https://api.github.com/repos/solana-foundation/solana-improvement-documents/commits?per_page=5) | ok | 185 ms | 2026-12-22T14:13:31Z |
+| [solana_news](https://solana.com/rss.xml) | error | 63 ms | 2026-12-22T14:13:31Z |
+| [solana_rpc](https://api.mainnet-beta.solana.com) | ok | 6092 ms | 2026-12-22T14:13:31Z |
 
 ## Coverage and interpretation
 
