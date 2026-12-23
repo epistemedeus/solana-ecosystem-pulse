@@ -1,28 +1,27 @@
 # Solana Ecosystem Pulse
 
-_Generated 2026-12-23T06:09:48Z · schema `solana.ecosystem.pulse.v1` · status **watch**_
+_Generated 2026-12-23T13:57:18Z · schema `solana.ecosystem.pulse.v1` · status **watch**_
 
 ## Executive snapshot
 
 | Metric | Value |
 |---|---:|
 | Network health | ok |
-| Recent TPS / non-vote TPS | 1,283.0 / 1,283.0 |
-| Recent slot time | 218.2 ms |
-| Epoch progress | 43.9% |
+| Recent TPS / non-vote TPS | 1,243.4 / 1,243.4 |
+| Recent slot time | 215.1 ms |
+| Epoch progress | 73.9% |
 | Active / delinquent validators | 641 / 49 |
 | Delinquent stake | 0.027% |
 | Nakamoto coefficient (33%) | 18 |
-| SOL price (24h) | $58.35 (3.08%) |
-| DeFi TVL | $4.03B |
-| Stablecoin supply | $12.33B |
-| DEX volume, 24h | $1.26B |
+| SOL price (24h) | $58.42 (2.35%) |
+| DeFi TVL | $4.04B |
+| Stablecoin supply | $12.30B |
+| DEX volume, 24h | $1.45B |
 
 ## Anomalies
 
-- **WARNING: source.agave_releases:** agave_releases failed; output is partial. (HTTPError: HTTP Error 403: rate limit exceeded)
-- **WARNING: source.simd_updates:** simd_updates failed; output is partial. (HTTPError: HTTP Error 403: rate limit exceeded)
 - **WARNING: source.solana_news:** solana_news failed; output is partial. (HTTPError: HTTP Error 429: Too Many Requests)
+- **INFO: dex_volume_change_24h_pct:** DEX volume changed at least 35% day over day. (fixed threshold)
 
 ## Validator concentration
 
@@ -46,19 +45,24 @@ _Generated 2026-12-23T06:09:48Z · schema `solana.ecosystem.pulse.v1` · status 
 
 ### Agave releases
 
+- [Release v5.0.0-beta.0](https://github.com/anza-xyz/agave/releases/tag/v5.0.0-beta.0) (2026-12-23T03:12:18Z)
+- [Release v4.5.2](https://github.com/anza-xyz/agave/releases/tag/v4.5.2) (2026-12-22T06:35:41Z)
+- [Release v4.5.1](https://github.com/anza-xyz/agave/releases/tag/v4.5.1) (2026-12-16T16:07:38Z)
+- [Release v4.5.0](https://github.com/anza-xyz/agave/releases/tag/v4.5.0) (2026-12-08T21:55:58Z)
+- [Release v5.0.0-alpha.2](https://github.com/anza-xyz/agave/releases/tag/v5.0.0-alpha.2) (2026-12-08T14:53:34Z)
 
 ## Source health
 
 | Source | Status | Latency | Checked |
 |---|---|---:|---|
-| [agave_releases](https://api.github.com/repos/anza-xyz/agave/releases?per_page=5) | error | 93 ms | 2026-12-23T06:09:42Z |
-| [coingecko](https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=usd&include_24hr_change=true&include_market_cap=true) | ok | 145 ms | 2026-12-23T06:09:42Z |
-| [defillama_chains](https://api.llama.fi/v2/chains) | ok | 85 ms | 2026-12-23T06:09:42Z |
-| [defillama_dex](https://api.llama.fi/overview/dexs/Solana?excludeTotalDataChart=true&excludeTotalDataChartBreakdown=true&dataType=dailyVolume) | ok | 108 ms | 2026-12-23T06:09:42Z |
-| [defillama_stables](https://stablecoins.llama.fi/stablecoinchains) | ok | 96 ms | 2026-12-23T06:09:42Z |
-| [simd_updates](https://api.github.com/repos/solana-foundation/solana-improvement-documents/commits?per_page=5) | error | 92 ms | 2026-12-23T06:09:42Z |
-| [solana_news](https://solana.com/rss.xml) | error | 136 ms | 2026-12-23T06:09:42Z |
-| [solana_rpc](https://api.mainnet-beta.solana.com) | ok | 6210 ms | 2026-12-23T06:09:42Z |
+| [agave_releases](https://api.github.com/repos/anza-xyz/agave/releases?per_page=5) | ok | 313 ms | 2026-12-23T13:57:10Z |
+| [coingecko](https://api.coingecko.com/api/v3/simple/price?ids=solana&vs_currencies=usd&include_24hr_change=true&include_market_cap=true) | ok | 118 ms | 2026-12-23T13:57:10Z |
+| [defillama_chains](https://api.llama.fi/v2/chains) | ok | 832 ms | 2026-12-23T13:57:10Z |
+| [defillama_dex](https://api.llama.fi/overview/dexs/Solana?excludeTotalDataChart=true&excludeTotalDataChartBreakdown=true&dataType=dailyVolume) | ok | 135 ms | 2026-12-23T13:57:10Z |
+| [defillama_stables](https://stablecoins.llama.fi/stablecoinchains) | ok | 653 ms | 2026-12-23T13:57:10Z |
+| [simd_updates](https://api.github.com/repos/solana-foundation/solana-improvement-documents/commits?per_page=5) | ok | 410 ms | 2026-12-23T13:57:10Z |
+| [solana_news](https://solana.com/rss.xml) | error | 95 ms | 2026-12-23T13:57:10Z |
+| [solana_rpc](https://api.mainnet-beta.solana.com) | ok | 7977 ms | 2026-12-23T13:57:10Z |
 
 ## Coverage and interpretation
 
